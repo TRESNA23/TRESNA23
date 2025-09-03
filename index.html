@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano Estratégico Messe Hotel da Huíla</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .slides-container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .slide {
+            display: none;
+            padding: 40px;
+            min-height: 400px;
+        }
+        .slide.active {
+            display: block;
+        }
+        .slide-title {
+            color: #1a5276;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        .nav-buttons {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 40px;
+            background-color: #1a5276;
+        }
+        .nav-button {
+            background-color: transparent;
+            border: 2px solid white;
+            color: white;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .nav-button:hover {
+            background-color: rgba(255,255,255,0.2);
+        }
+        .progress-bar {
+            height: 6px;
+            background-color: #e0e0e0;
+        }
+        .progress {
+            height: 100%;
+            background-color: #1a5276;
+            width: 10%;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .kpi-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+        .kpi-box {
+            width: 30%;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .kpi-title {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        .kpi-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a5276;
+        }
+        @media (max-width: 768px) {
+            .slide {
+                padding: 20px;
+            }
+            .kpi-box {
+                width: 45%;
+            }
+        }
+        @media (max-width: 480px) {
+            .kpi-box {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="slides-container">
+            <div class="progress-bar">
+                <div class="progress" id="progress-bar"></div>
+            </div>
+            <div id="slides">
+                <!-- Slide 1: Capa -->
+                <div class="slide active">
+                    <h1 class="slide-title">Plano Estratégico de Gestão</h1>
+                    <h2 style="text-align: center; color: #3498db; margin-bottom: 40px;">Messe Hotel da Huíla</h2>
+                    <div style="text-align: center; margin: 50px 0;">
+                        <p style="font-size: 18px;">Orçamento Mensal de Gestão:</p>
+                        <p style="font-size: 32px; font-weight: bold; color: #2ecc71;">2.500.000,00 Kwanzas</p>
+                    </div>
+                    <p class="text-center">Plano Estratégico com Previsão de Lucros</p>
+                    <p class="text-center" style="margin-top: 60px; font-size: 14px; color: #777;">Março 2025</p>
+                </div>
+
+                <!-- Slide 2: Visão Geral -->
+                <div class="slide">
+                    <h2 class="slide-title">Visão Geral do Negócio</h2>
+                    <div class="two-column">
+                        <div class="column">
+                            <h3>Estrutura do Hotel</h3>
+                            <ul>
+                                <li>Recepção e quartos</li>
+                                <li>Restaurante</li>
+                                <li>Bar</li>
+                                <li>Piscina</li>
+                                <li>Cozinha</li>
+                                <li>Pastelaria</li>
+                                <li>Lavandaria</li>
+                                <li>Salão de festas</li>
+                                <li>Refeitório</li>
+                                <li>Direção</li>
+                                <li>Secretaria</li>
+                                <li>Recursos Humanos</li>
+                                <li>Governança</li>
+                                <li>Gestão de Vendas</li>
+                                <li>Relações Públicas e Marketing</li>
+                            </ul>
+                        </div>
+                        <div class="column">
+                            <h3>Objetivos</h3>
+                            <ul>
+                                <li>Maximizar taxa de ocupação</li>
+                                <li>Garantir excelência em serviços</li>
+                                <li>Otimizar receitas por hóspede</li>
+                                <li>Controlar custos operacionais</li>
+                                <li>Ampliar serviços complementares</li>
+                                <li>Desenvolver reputação regional</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div style="margin-top: 30px;">
+                        <h3>Vantagens Competitivas</h3>
+                        <p>Messe Hotel da Huíla oferece experiência completa integrando hospedagem, gastronomia e eventos, com foco na cultura e hospitalidade característica da província da Huíla.</p>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Alocação Orçamentária -->
+                <div class="slide">
+                    <h2 class="slide-title">Alocação do Orçamento Mensal</h2>
+                    <div style="display: flex; align-items: center; justify-content: space-around;">
+                        <div>
+                            <div class="pie-chart"></div>
+                            <div class="pie-legend">
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #3498db;"></div>
+                                    <span>Pessoal (45%): 1.125.000 Kz</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #2ecc71;"></div>
+                                    <span>Insumos (20%): 500.000 Kz</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #f39c12;"></div>
+                                    <span>Manutenção (15%): 375.000 Kz</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #e74c3c;"></div>
+                                    <span>Marketing (15%): 375.000 Kz</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #9b59b6;"></div>
+                                    <span>Contingência (5%): 125.000 Kz</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="footnote">* A alocação considera um orçamento mensal de gestão de 2.500.000,00 Kwanzas</p>
+                </div>
+
+                <!-- Slide 4: Receitas dos Quartos e Bebidas -->
+                <div class="slide">
+                    <h2 class="slide-title">Receitas dos Quartos e Bebidas</h2>
+                    <h3>Receita dos Quartos</h3>
+                    <table>
+                        <tr>
+                            <th>Tipo de Quarto</th>
+                            <th>Diárias</th>
+                            <th>Preço por Diária (Kz)</th>
+                            <th>Receita Total (Kz)</th>
+                        </tr>
+                        <tr>
+                            <td>Suíte Master</td>
+                            <td>6</td>
+                            <td>28.500</td>
+                            <td>171.000</td>
+                        </tr>
+                        <tr>
+                            <td>Executiva</td>
+                            <td>4</td>
+                            <td>26.500</td>
+                            <td>106.000</td>
+                        </tr>
+                        <tr>
+                            <td>Casal</td>
+                            <td>11</td>
+                            <td>18.500</td>
+                            <td>203.500</td>
+                        </tr>
+                        <tr>
+                            <td>Twin</td>
+                            <td>8</td>
+                            <td>18.500</td>
+                            <td>148.000</td>
+                        </tr>
+                        <tr style="font-weight: bold;">
+                            <td>TOTAL</td>
+                            <td></td>
+                            <td></td>
+                            <td>628.500 Kz</td>
+                        </tr>
+                    </table>
+
+                    <h3>Vendas de Bebidas</h3>
+                    <p><strong>Cerveja:</strong> 300 Kz por unidade, comprada a 250 Kz. 20 caixas de 24 cervejas por mês.</p>
+                    <p><strong>Gasosa:</strong> 300 Kz por unidade, comprada a 250 Kz. 20 caixas de 24 gasosas por mês.</p>
+                    <p><strong>Prato Mais Barato:</strong> 5.500 Kz no restaurante.</p>
+
+                    <h3>Receita e Custo das Bebidas</h3>
+                    <table>
+                        <tr>
+                            <th>Bebida</th>
+                            <th>Preço de Venda (Kz)</th>
+                            <th>Custo (Kz)</th>
+                            <th>Unidades Vendidas</th>
+                            <th>Receita Total (Kz)</th>
+                            <th>Custo Total (Kz)</th>
+                            <th>Lucro Total (Kz)</th>
+                        </tr>
+                        <tr>
+                            <td>Cerveja</td>
+                            <td>300</td>
+                            <td>250</td>
+                            <td>480</td> <!-- 20 caixas x 24 unidades -->
+                            <td>144.000</td> <!-- 300 Kz x 480 -->
+                            <td>120.000</td> <!-- 250 Kz x 480 -->
+                            <td>24.000</td>
+                        </tr>
+                        <tr>
+                            <td>Gasosa</td>
+                            <td>300</td>
+                            <td>250</td>
+                            <td>480</td> <!-- 20 caixas x 24 unidades -->
+                            <td>144.000</td> <!-- 300 Kz x 480 -->
+                            <td>120.000</td> <!-- 250 Kz x 480 -->
+                            <td>24.000</td>
+                        </tr>
+                        <tr style="font-weight: bold;">
+                            <td>TOTAL</td>
+                            <td></td>
+                            <td></td>
+                            <td>960</td>
+                            <td>288.000</td>
+                            <td>240.000</td>
+                            <td>48.000</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Slide 5: Vendas do Restaurante -->
+                <div class="slide">
+                    <h2 class="slide-title">Vendas do Restaurante</h2>
+                    <table>
+                        <tr>
+                            <th>Prato</th>
+                            <th>Preço de Venda (Kz)</th>
+                            <th>Unidades Vendidas</th>
+                            <th>Receita Total (Kz)</th>
+                        </tr>
+                        <tr>
+                            <td>Bitoque</td>
+                            <td>5.000</td>
+                            <td>200</td> <!-- Exemplo de unidades vendidas -->
+                            <td>1.000.000</td> <!-- 5.000 Kz x 200 -->
+                        </tr>
+                        <tr>
+                            <td>Cozido</td>
+                            <td>5.500</td>
+                            <td>150</td> <!-- Exemplo de unidades vendidas -->
+                            <td>825.000</td> <!-- 5.500 Kz x 150 -->
+                        </tr>
+                        <tr>
+                            <td>Funji com Corvina Grelhada</td>
+                            <td>5.500</td>
+                            <td>100</td> <!-- Exemplo de unidades vendidas -->
+                            <td>550.000</td> <!-- 5.500 Kz x 100 -->
+                        </tr>
+                        <tr style="font-weight: bold;">
+                            <td>TOTAL</td>
+                            <td></td>
+                            <td></td>
+                            <td>2.375.000 Kz</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Slide 6: KPIs de Desempenho -->
+                <div class="slide">
+                    <h2 class="slide-title">Indicadores Chave de Desempenho (KPIs)</h2>
+                    <div class="kpi-container">
+                        <div class="kpi-box">
+                            <div class="kpi-title">Taxa de Ocupação</div>
+                            <div class="kpi-value">70%</div>
+                            <div>Meta mensal</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Receita Média/Hóspede</div>
+                            <div class="kpi-value">35.000 Kz</div>
+                            <div>Diária com serviços</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Taxa de Retorno</div>
+                            <div class="kpi-value">25%</div>
+                            <div>Clientes recorrentes</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Avaliações Positivas</div>
+                            <div class="kpi-value">85%</div>
+                            <div>Satisfação de clientes</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Eventos Mensais</div>
+                            <div class="kpi-value">8+</div>
+                            <div>Corporativos e sociais</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Margem de Lucro</div>
+                            <div class="kpi-value">30%</div>
+                            <div>Sobre receita total</div>
+                        </div>
+                    </div>
+                    <p class="footnote">* Os KPIs serão monitorados mensalmente para ajustes na estratégia</p>
+                </div>
+
+                <!-- Slide 7: Previsão de Lucros (Mensal) -->
+                <div class="slide">
+                    <h2 class="slide-title">Previsão de Lucros Mensais</h2>
+                    <table>
+                        <tr>
+                            <th>Área</th>
+                            <th>Receita (Kz)</th>
+                            <th>Custo (Kz)</th>
+                            <th>Lucro (Kz)</th>
+                        </tr>
+                        <tr>
+                            <td>Hospedagem</td>
+                            <td>4.200.000</td>
+                            <td>1.260.000</td>
+                            <td>2.940.000</td>
+                        </tr>
+                        <tr>
+                            <td>Restaurante</td>
+                            <td>1.800.000</td>
+                            <td>810.000</td>
+                            <td>990.000</td>
+                        </tr>
+                        <tr>
+                            <td>Bar</td>
+                            <td>1.200.000</</td>
+                            <td>480.000</td>
+                            <td>720.000</td>
+                        </tr>
+                        <tr>
+                            <td>Eventos</td>
+                            <td>1.500.000</td>
+                            <td>600.000</td>
+                            <td>900.000</td>
+                        </tr>
+                        <tr>
+                            <td>Piscina</td>
+                            <td>500.000</td>
+                            <td>150.000</td>
+                            <td>350.000</td>
+                        </tr>
+                        <tr>
+                            <td>Serviços Complementares</td>
+                            <td>800.000</td>
+                            <td>320.000</td>
+                            <td>480.000</td>
+                        </tr>
+                        <tr style="font-weight: bold;">
+                            <td>TOTAL</td>
+                            <td>10.000.000</td>
+                            <td>3.620.000</td>
+                            <td>6.380.000</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Slide 8: Previsão de Lucros (Trimestral) -->
+                <div class="slide">
+                    <h2 class="slide-title">Previsão de Lucros Trimestrais</h2>
+                    <table>
+                        <tr>
+                            <th>Mês</th>
+                            <th>Receita (Kz)</th>
+                            <th>Custos (Kz)</th>
+                            <th>Lucro (Kz)</th>
+                            <th>Margem</th>
+                        </tr>
+                        <tr>
+                            <td>Mês 1</td>
+                            <td>10.000.000</td>
+                            <td>3.620.000</td>
+                            <td>6.380.000</td>
+                            <td>63.8%</td>
+                        </tr>
+                        <tr>
+                            <td>Mês 2</td>
+                            <td>10.500.000</td>
+                            <td>3.780.000</td>
+                            <td>6.720.000</td>
+                            <td>64.0%</td>
+                        </tr>
+                        <tr>
+                            <td>Mês 3</td>
+                            <td>11.200.000</td>
+                            <td>3.950.000</td>
+                            <td>7.250.000</td>
+                            <td>64.7%</td>
+                        </tr>
+                        <tr style="font-weight: bold;">
+                            <td>TOTAL TRIMESTRAL</td>
+                            <td>31.700.000</td>
+                            <td>11.350.000</td>
+                            <td>20.350.000</td>
+                            <td>64.2%</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Slide 9: Previsão de Lucros (Semestral) -->
+                <div class="slide">
+                    <h2 class="slide-title">Previsão de Lucros Semestrais</h2>
+                    <table>
+                        <tr>
+                            <th>Trimestre</th>
+                            <th>Receita (Kz)</th>
+                            <th>Custos (Kz)</th>
+                            <th>Lucro (Kz)</th>
+                        </tr>
+                        <tr>
+                            <td>Trimestre 1</td>
+                            <td>31.700.000</td>
+                            <td>11.350.000</td>
+                            <td>20.350.000</td>
+                        </tr>
+                        <tr>
+                            <td>Trimestre 2</td>
+                            <td>35.500.000</td>
+                            <td>12.425.000</td>
+                            <td>23.075.000</td>
+                        </tr>
+                        <tr style="font-weight: bold;">
+                            <td>TOTAL SEMESTRAL</td>
+                            <td>67.200.000</td>
+                            <td>23.775.000</td>
+                            <td>43.425.000</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Slide 10: Previsão de Lucros (Anual) -->
+                <div class="slide">
+                    <h2 class="slide-title">Previsão de Lucros Anuais</h2>
+                    <table>
+                        <tr>
+                            <th>Semestre</th>
+                            <th>Receita (Kz)</th>
+                            <th>Custos (Kz)</th>
+                            <th>Lucro (Kz)</th>
+                        </tr>
+                        <tr>
+                            <td>Semestre 1</td>
+                            <td>67.200.000</td>
+                            <td>23.775.000</td>
+                            <td>43.425.000</td>
+                        </tr>
+                        <tr>
+                            <td>Semestre 2</td>
+                            <td>77.800.000</td>
+                            <td>26.452.000</td>
+                            <td>51.348.000</td>
+                        </tr>
+                        <tr style="font-weight: bold;">
+                            <td>TOTAL ANUAL</td>
+                            <td>145.000.000</td>
+                            <td>50.227.000</td>
+                            <td>94.773.000</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Slide 11: Plano de Ação -->
+                <div class="slide">
+                    <h2 class="slide-title">Plano de Ação</h2>
+                    <div class="two-column">
+                        <div class="column">
+                            <h3>Curto Prazo (1-3 meses)</h3>
+                            <div class="action-item">Otimização dos processos operacionais</div>
+                            <div class="action-item">Treinamento da equipe para padrão de excelência</div>
+                            <div class="action-item">Implementação de sistema de gestão integrado</div>
+                            <div class="action-item">Campanha de marketing local</div>
+                            
+                            <h3>Médio Prazo (3-6 meses)</h3>
+                            <div class="action-item">Desenvolvimento de pacotes sazonais</div>
+                            <div class="action-item">Parcerias com operadores turísticos</div>
+                            <div class="action-item">Eventos promocionais temáticos</div>
+                        </div>
+                        <div class="column">
+                            <h3>Longo Prazo (6-12 meses)</h3>
+                            <div class="action-item">Programa de fidelidade consolidado</div>
+                            <div class="action-item">Expansão de serviços complementares</div>
+                            <div class="action-item">Posicionamento como referência regional</div>
+                            
+                            <h3>Monitoramento Contínuo</h3>
+                            <div class="action-item">Avaliação semanal dos KPIs</div>
+                            <div class="action-item">Pesquisas de satisfação com clientes</div>
+                            <div class="action-item">Análise comparativa com concorrentes</div>
+                            <div class="action-item">Ajustes estratégicos trimestrais</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 12: Conclusão -->
+                <div class="slide">
+                    <h2 class="slide-title">Conclusão</h2>
+                    <div style="text-align: center; margin: 30px 0;">
+                        <h3>Síntese Financeira Anual</h3>
+                        <div style="display: flex; justify-content: space-around; margin: 30px 0;">
+                            <div>
+                                <p>Investimento em Gestão</p>
+                                <p style="font-size: 24px; font-weight: bold;">30.000.000 Kz</p>
+                            </div>
+                            <div>
+                                <p>Receita Projetada</p>
+                                <p style="font-size: 24px; font-weight: bold;">145.000.000 Kz</p>
+                            </div>
+                            <div>
+                                <p>Lucro Esperado</p>
+                                <p style="font-size: 24px; font-weight: bold; color: #2ecc71;">94.773.000 Kz</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Fatores Críticos de Sucesso</h3>
+                        <ul>
+                            <li>Excelência no atendimento e qualidade dos serviços</li>
+                            <li>Gestão eficiente de custos e insumos</li>
+                            <li>Marketing estratégico com foco no público regional</li>
+                            <li>Diversificação de fontes de receita (eventos, F&B, etc.)</li>
+                            <li>Adaptação às necessidades e feedback dos clientes</li>
+                        </ul>
+                    </div>
+                    <p style="text-align: center; margin-top: 30px; font-weight: bold;">
+                        Com execução consistente da estratégia, o Messe Hotel da Huíla tem potencial para 
+                        tornar-se uma operação altamente lucrativa e referência na região.
+                    </p>
+                </div>
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-button" id="prev-btn">Anterior</button>
+                <span id="slide-counter" style="color: white;">1/12</span>
+                <button class="nav-button" id="next-btn">Próximo</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const slideCounter = document.getElementById('slide-counter');
+            const progressBar = document.getElementById('progress-bar');
+            let currentSlide = 0;
+            
+            function updateSlides() {
+                slides.forEach((slide, index) => {
+                    slide.classList.remove('active');
+                });
+                slides[currentSlide].classList.add('active');
+                
+                slideCounter.textContent = `${currentSlide + 1}/${slides.length}`;
+                progressBar.style.width = `${((currentSlide + 1) / slides.length) * 100}%`;
+                
+                prevBtn.disabled = currentSlide === 0;
+                nextBtn.disabled = currentSlide === slides.length - 1;
+            }
+            
+            prevBtn.addEventListener('click', function() {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    updateSlides();
+                }
+            });
+            
+            nextBtn.addEventListener('click', function() {
+                if (currentSlide < slides.length - 1) {
+                    currentSlide++;
+                    updateSlides();
+                }
+            });
+
+            updateSlides();
+        });
+    </script>
+</body>
+</html>
